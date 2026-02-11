@@ -1,12 +1,32 @@
-// template
-const tintColorLight = "#2f95dc";
-
-export default {
+const Colors = {
+  primary: "#0EA5E9",
+  primaryDark: "#0284C7",
+  secondary: "#F59E0B",
+  secondaryDark: "#D97706",
+  accent: "#10B981",
+  danger: "#EF4444",
+  background: "#0A1628",
+  backgroundSecondary: "#111D32",
+  backgroundTertiary: "#1A2942",
+  card: "#162236",
+  cardBorder: "#1E3A5F",
+  text: "#F8FAFC",
+  textSecondary: "#94A3B8",
+  textMuted: "#64748B",
+  border: "#1E3A5F",
+  success: "#10B981",
+  warning: "#F59E0B",
+  info: "#0EA5E9",
+  ceo: "#F59E0B",
+  coo: "#0EA5E9",
+  analyst: "#10B981",
   light: {
-    text: "#000",
-    background: "#fff",
-    tint: tintColorLight,
-    tabIconDefault: "#ccc",
-    tabIconSelected: tintColorLight,
+    text: "#F8FAFC",
+    background: "#0A1628",
+    tint: "#0EA5E9",
+    tabIconDefault: "#64748B",
+    tabIconSelected: "#0EA5E9",
   },
 };
+
+export default Colors;
